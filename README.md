@@ -5,7 +5,7 @@ Guide pratique pour tous publics : comprendre ses finances, établir un budget, 
 ## Contenu du livre
 
 - [Manuscrit Markdown — 100 pages numérotées](./livre-gestion-argent.md)
-- [Version PDF — 100 pages numérotées, plus couverture et sommaire](./livre-gestion-argent.pdf)
+- [Version PDF — mise en page éditoriale, 100 pages numérotées et pages liminaires](./livre-gestion-argent.pdf)
 - [Version HTML imprimable avec sauts de page A4](./livre-gestion-argent.html)
 
 Le livre comprend des cas concrets, des exercices, des tableaux à recopier, un glossaire et un plan d’action.
